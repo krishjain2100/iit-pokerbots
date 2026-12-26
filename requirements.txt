@@ -1,0 +1,13 @@
+# Python 3.12
+
+# engines and bots
+eval7==0.1.10
+future==1.0.0
+pyparsing==3.3.2
+
+# Sneak Peek v1 to v3
+treys==0.1.8
+
+# log viewer
+pandas==2.3.3
+streamlit==1.54.0
